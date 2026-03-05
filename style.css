@@ -1,0 +1,255 @@
+/* =======================
+   Reset
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =======================
+   Body
+======================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+/* =======================
+   Sections
+======================= */
+section {
+    padding: 80px 100px;
+}
+
+/* =======================
+   Header
+======================= */
+header {
+    background: #0f172a;
+    padding: 20px 100px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* =======================
+   Hero 
+======================= */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background: linear-gradient(135deg, #ffffff, #f8fafc);
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.07);
+    padding: 50px;
+    gap: 40px;
+}
+
+.hero article {
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 520px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 800;
+}
+
+.hero .title {
+    font-size: 22px;
+    color: #475569;
+    font-weight: 500;
+}
+
+.hero img {
+    width: 320px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+
+/* =======================
+   Button
+======================= */
+button {
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(37,99,235,0.4);
+}
+
+/* =======================
+   About
+======================= */
+.about {
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #475569;
+}
+
+/* =======================
+   Skills
+======================= */
+.skills {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.skills h2 {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.skills article {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 170px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.skills article:hover {
+    transform: translateY(-8px);
+}
+
+.skills img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+/* =======================
+   Contact
+======================= */
+.contact {
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+/* =======================
+   Footer
+======================= */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0f172a;
+    color: #cbd5e1;
+    margin-top: 40px;
+}
+
+/* =======================
+   Responsive
+======================= */
+@media (max-width: 768px) {
+
+    section {
+        padding: 50px 20px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 25px;
+    }
+
+    .hero article {
+        align-items: center;
+    }
+
+    .hero img {
+        width: 220px;
+        margin-top: 25px;
+    }
+
+    .skills {
+        flex-direction: column;
+        align-items: center;
+    }
+}
